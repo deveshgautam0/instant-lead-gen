@@ -26,5 +26,3 @@ instance/
 config.yaml
 .env
 *.log
-output/
-exports/
